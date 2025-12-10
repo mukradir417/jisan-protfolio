@@ -3,137 +3,296 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Muktadir Al Sabir | Fast Portfolio</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <title>Muktadir Al Sabir | Pro Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <canvas id="canvas1"></canvas>
+    <canvas id="bgCanvas"></canvas>
 
     <nav class="navbar">
-        <div class="logo">Muktadir<span class="dot">.</span></div>
+        <div class="logo">Muktadir<span class="gradient-text">.Dev</span></div>
         <ul class="nav-links">
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#certificates">Certificates</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#timeline">Journey</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact" class="btn-nav">Contact</a></li>
         </ul>
-        <div class="nav-icons">
-            <i class="fas fa-moon" id="theme-toggle"></i>
-            <div class="hamburger">
-                <i class="fas fa-bars"></i>
-            </div>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
         </div>
     </nav>
 
     <section id="home" class="hero">
-        <div class="hero-content"> 
-            <h3>Welcome to my world</h3>
-            <h1>Muktadir Al Sabir</h1>
-            <p>I am a <span class="type-text"></span></p>
-            <div class="social-icons">
-                <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-                <a href="#" target="_blank"><i class="fab fa-github"></i></a>
-                <a href="#" target="_blank"><i class="fas fa-envelope"></i></a>
+        <div class="hero-content">
+            <div class="badge"><i class="fas fa-shield-alt"></i> Cyber Security & App Expert</div>
+            <h1>Hi, I'm <br><span class="gradient-text name-reveal">Muktadir Al Sabir</span></h1>
+            <p>
+                A visionary <span class="highlight">App Developer</span> and <span class="highlight">Security Analyst</span>.
+                I build high-performance mobile applications and secure digital infrastructures against modern threats.
+            </p>
+            
+            <div class="social-hub">
+                <a href="https://github.com/mukradir417" target="_blank" class="s-icon gh"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/muktadir-sabir-8b321b280?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="s-icon li"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.facebook.com/al.sabir.925/" target="_blank" class="s-icon fb"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://wa.me/8801777518241" target="_blank" class="s-icon wa"><i class="fab fa-whatsapp"></i></a>
             </div>
-            <a href="#" class="btn">Download CV</a>
+
+            <div class="cta-group">
+                <a href="cv.pdf" download class="btn btn-primary">
+                    <i class="fas fa-download"></i> Download CV
+                </a>
+                <a href="#contact" class="btn btn-secondary">Let's Talk</a>
+            </div>
         </div>
-        
-        <div class="hero-img"> 
-            <div class="img-box">
-                <img src="img/sabir.jpg" alt="Muktadir Al Sabir">
+
+        <div class="hero-img-container">
+            <div class="glow-circle"></div>
+            <img src="img/sabir.jpg" alt="Muktadir" class="profile-pic" onerror="this.src='https://avatar.iran.liara.run/public/boy'">
+            
+            <div class="float-card c1"><i class="fas fa-code"></i></div>
+            <div class="float-card c2"><i class="fas fa-bug"></i></div>
+            <div class="float-card c3"><i class="fab fa-python"></i></div>
+        </div>
+    </section>
+
+    <section id="about" class="section reveal">
+        <div class="section-header">
+            <h2 class="gradient-text">About Me</h2>
+            <p>The person behind the code</p>
+        </div>
+        <div class="about-container glass-panel">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>From Daffodil to Digital Defender</h3>
+                    <p>
+                        I hold a <strong>B.Sc. in Computer Science</strong> from <strong>Daffodil International University (DIU)</strong>. 
+                        My journey began with a curiosity about how software works, which evolved into a passion for creating seamless mobile experiences using <strong>Flutter</strong> and ensuring their safety through rigorous <strong>Cyber Security</strong> practices.
+                    </p>
+                    <p style="margin-top: 15px;">
+                        I am also active in <strong>Competitive Programming</strong> (Codeforces) to sharpen my problem-solving skills. I believe in writing code that is not only functional but also secure by design.
+                    </p>
+                    
+                    <div class="info-list">
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> Mobile App Development (Android/iOS)</li>
+                            <li><i class="fas fa-check-circle"></i> Penetration Testing & Security Audits</li>
+                            <li><i class="fas fa-check-circle"></i> Clean Architecture & Secure Coding</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <h2>15+</h2>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat-card">
+                        <h2>300+</h2>
+                        <p>Problems Solved</p>
+                    </div>
+                    <div class="stat-card">
+                        <h2>24/7</h2>
+                        <p>Cyber Monitoring</p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
-    <section id="about" class="section glass reveal">
-        <div class="title">
-            <h2>About Me</h2>
+    <section id="services" class="section reveal">
+        <div class="section-header">
+            <h2 class="gradient-text">My Services</h2>
+            <p>What I can do for you</p>
         </div>
-        <div class="about-content">
-            <p>
-                Hello! I am <strong>Muktadir Al Sabir</strong>, a tech enthusiast specializing in <strong>App Development</strong> and <strong>Cyber Security</strong>. 
-                I graduated with a B.Sc. in Computer Science from <strong>Daffodil International University (DIU)</strong>. 
-                My goal is to build secure, efficient, and scalable digital solutions.
-            </p>
-            <div class="info-box">
-                <div><i class="fas fa-graduation-cap"></i> <span>Degree:</span> B.Sc. (CSE)</div>
-                <div><i class="fas fa-code"></i> <span>Focus:</span> App Dev & Security</div>
-                <div><i class="fas fa-map-marker-alt"></i> <span>Location:</span> Dhaka, BD</div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="icon-box"><i class="fas fa-mobile-alt"></i></div>
+                <h3>App Development</h3>
+                <p>Building cross-platform apps using Flutter & Dart. High performance, beautiful UI, and smooth UX guaranteed.</p>
+                <ul class="service-list">
+                    <li>Android & iOS Apps</li>
+                    <li>UI/UX Implementation</li>
+                    <li>API Integration</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <div class="icon-box"><i class="fas fa-user-shield"></i></div>
+                <h3>Cyber Security</h3>
+                <p>Securing your digital assets. I perform vulnerability assessments to find loopholes before hackers do.</p>
+                <ul class="service-list">
+                    <li>Penetration Testing</li>
+                    <li>Malware Analysis</li>
+                    <li>Security Audits</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <div class="icon-box"><i class="fas fa-code"></i></div>
+                <h3>Custom Solutions</h3>
+                <p>Need a custom tool or script? I develop robust software solutions tailored to your business needs.</p>
+                <ul class="service-list">
+                    <li>Python Scripting</li>
+                    <li>Automation Tools</li>
+                    <li>Bug Fixing</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="timeline" class="section reveal">
+        <div class="section-header">
+            <h2 class="gradient-text">Journey & Education</h2>
+            <p>My academic and professional path</p>
+        </div>
+        <div class="timeline-box glass-panel">
+            <div class="timeline-item">
+                <div class="t-year">2020 - 2024</div>
+                <div class="t-content">
+                    <h3>B.Sc. in Computer Science</h3>
+                    <span>Daffodil International University (DIU)</span>
+                    <p>Graduated with strong fundamentals in Algorithms, Data Structures, and Network Security.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="t-year">2023</div>
+                <div class="t-content">
+                    <h3>Cyber Security Certification</h3>
+                    <span>Ethical Hacking Course</span>
+                    <p>Specialized training in Kali Linux, Metasploit, and network defense strategies.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="t-year">Present</div>
+                <div class="t-content">
+                    <h3>Freelance App Developer</h3>
+                    <span>Remote / Upwork</span>
+                    <p>Developing secure mobile applications for various international clients.</p>
+                </div>
             </div>
         </div>
     </section>
 
     <section id="skills" class="section reveal">
-        <div class="title">
-            <h2>My Skills</h2>
+        <div class="section-header">
+            <h2 class="gradient-text">Tech Stack</h2>
+            <p>Tools I use daily</p>
         </div>
-        <div class="skills-container">
-            <div class="skill-card">
-                <i class="fab fa-android"></i>
-                <h3>App Dev</h3>
-                <div class="progress-container">
-                    <div class="progress-bar" data-width="90%"></div>
-                </div>
+        <div class="skills-grid">
+            <div class="skill-item color-1">
+                <i class="fab fa-flutter"></i>
+                <h3>Flutter</h3>
+                <div class="bar-bg"><div class="bar-fill" style="width: 95%"></div></div>
             </div>
-            <div class="skill-card">
-                <i class="fas fa-user-secret"></i>
-                <h3>Cyber Security</h3>
-                <div class="progress-container">
-                    <div class="progress-bar" data-width="85%"></div>
-                </div>
+            <div class="skill-item color-2">
+                <i class="fas fa-shield-virus"></i>
+                <h3>Security</h3>
+                <div class="bar-bg"><div class="bar-fill" style="width: 85%"></div></div>
             </div>
-            <div class="skill-card">
-                <i class="fab fa-java"></i>
-                <h3>Java / Kotlin</h3>
-                <div class="progress-container">
-                    <div class="progress-bar" data-width="80%"></div>
-                </div>
+            <div class="skill-item color-3">
+                <i class="fab fa-python"></i>
+                <h3>Python</h3>
+                <div class="bar-bg"><div class="bar-fill" style="width: 80%"></div></div>
             </div>
-            <div class="skill-card">
-                <i class="fas fa-network-wired"></i>
-                <h3>Networking</h3>
-                <div class="progress-container">
-                    <div class="progress-bar" data-width="75%"></div>
-                </div>
+            <div class="skill-item color-4">
+                <i class="fab fa-git-alt"></i>
+                <h3>Git & GitHub</h3>
+                <div class="bar-bg"><div class="bar-fill" style="width: 90%"></div></div>
             </div>
         </div>
     </section>
 
-    <section id="certificates" class="section glass reveal">
-        <div class="title">
-            <h2>Certifications</h2>
+    <section id="projects" class="section reveal">
+        <div class="section-header">
+            <h2 class="gradient-text">Recent Works</h2>
+            <p>Highlights of my development</p>
         </div>
-        <div class="portfolio-grid">
-            <div class="portfolio-item">
-                <div class="cert-icon"><i class="fas fa-university"></i></div>
-                <h3>B.Sc. Graduation</h3>
-                <p>Daffodil Int. University</p>
-                <span class="cert-badge">2024</span>
+        <div class="project-grid">
+            <div class="project-card">
+                <div class="p-img-overlay">
+                    <i class="fas fa-lock"></i>
+                </div>
+                <div class="p-content">
+                    <h3>Secure Chat App</h3>
+                    <p>A real-time messaging app with End-to-End encryption. Ensures total privacy for users.</p>
+                    <div class="tags">
+                        <span>Flutter</span><span>Firebase</span><span>AES</span>
+                    </div>
+                    <a href="https://github.com/mukradir417" target="_blank" class="p-btn">Source Code <i class="fas fa-arrow-right"></i></a>
+                </div>
             </div>
-            <div class="portfolio-item">
-                <div class="cert-icon"><i class="fas fa-code-branch"></i></div>
-                <h3>App Development</h3>
-                <p>Certified Android Dev</p>
-                <span class="cert-badge">2023</span>
+             <div class="project-card">
+                <div class="p-img-overlay">
+                    <i class="fas fa-bug"></i>
+                </div>
+                <div class="p-content">
+                    <h3>Malware Analyzer</h3>
+                    <p>An automated tool to scan file headers and detect potential malicious signatures.</p>
+                    <div class="tags">
+                        <span>Python</span><span>PEfile</span><span>Security</span>
+                    </div>
+                    <a href="https://github.com/mukradir417" target="_blank" class="p-btn">Source Code <i class="fas fa-arrow-right"></i></a>
+                </div>
             </div>
-            <div class="portfolio-item">
-                <div class="cert-icon"><i class="fas fa-shield-virus"></i></div>
-                <h3>Ethical Hacking</h3>
-                <p>Security Certification</p>
-                <span class="cert-badge">2022</span>
+             <div class="project-card">
+                <div class="p-img-overlay">
+                    <i class="fas fa-code"></i>
+                </div>
+                <div class="p-content">
+                    <h3>Lexical Analyzer</h3>
+                    <p>A compiler design project to identify tokens, keywords, and identifiers from source code.</p>
+                    <div class="tags">
+                        <span>C++</span><span>Compiler Design</span>
+                    </div>
+                    <a href="https://github.com/mukradir417" target="_blank" class="p-btn">Source Code <i class="fas fa-arrow-right"></i></a>
+                </div>
             </div>
         </div>
     </section>
 
     <section id="contact" class="section reveal">
-        <div class="title">
-            <h2>Contact Me</h2>
+        <div class="section-header">
+            <h2 class="gradient-text">Contact Me</h2>
+            <p>Let's build something secure together</p>
         </div>
-        <div class="contact-wrapper">
+        <div class="contact-box glass-panel">
+            <div class="contact-left">
+                <h3>Contact Info</h3>
+                <p class="c-desc">Feel free to reach out for any project or just to say hi.</p>
+                
+                <div class="c-row">
+                    <div class="icon-c"><i class="fas fa-phone-alt"></i></div>
+                    <div>
+                        <span>Phone</span>
+                        <p>+880 1777-518241</p>
+                    </div>
+                </div>
+                <div class="c-row">
+                    <div class="icon-c"><i class="fab fa-whatsapp"></i></div>
+                    <div>
+                        <span>WhatsApp</span>
+                        <p>+880 1777-518241</p>
+                    </div>
+                </div>
+                <div class="c-row">
+                    <div class="icon-c"><i class="fas fa-envelope"></i></div>
+                    <div>
+                        <span>Email</span>
+                        <p>muktadiralsabir21@gmail.com</p>
+                    </div>
+                </div>
+                <div class="c-row">
+                    <div class="icon-c"><i class="fas fa-map-marker-alt"></i></div>
+                    <div>
+                        <span>Location</span>
+                        <p>Dhaka, Bangladesh</p>
+                    </div>
+                </div>
+            </div>
+            
             <form class="contact-form">
                 <div class="input-group">
                     <input type="text" required>
@@ -144,20 +303,27 @@
                     <label>Your Email</label>
                 </div>
                 <div class="input-group">
-                    <textarea rows="5" required></textarea>
+                    <textarea rows="4" required></textarea>
                     <label>Your Message</label>
                 </div>
-                <button type="submit" class="btn">Send Message <i class="fas fa-paper-plane"></i></button>
+                <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
             </form>
         </div>
     </section>
 
-    <div class="scroll-top">
-        <i class="fas fa-arrow-up"></i>
-    </div>
-
     <footer>
-        <p>Copyright &copy; 2025 | Muktadir Al Sabir</p>
+        <div class="footer-content">
+            <div class="f-logo">Muktadir.Dev</div>
+            <p>Building the secure future of apps.</p>
+            <div class="f-socials">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 Muktadir Al Sabir. All rights reserved.</p>
+        </div>
     </footer>
 
     <script src="script.js"></script>
